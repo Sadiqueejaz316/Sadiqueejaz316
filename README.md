@@ -62,20 +62,10 @@ My work focuses on building **high-performance, reliable systems** that combine 
 - Used **Nginx + Redis + Docker**
 - Designed APIs using **Swagger/OpenAPI**
 
----
-
-## 📊 GitHub Stats
-
-![Saud's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sadiqueejaz316&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sadiqueejaz316&layout=compact&theme=radical)
-
----
-
 ## 🤝 Let's Connect
 
 - 💼 LinkedIn: https://linkedin.com/in/contactmohammad-ejaz  
-- 📧 Email: mohammad.ejaz3114@gmail.com  
+- 📧 Email: mohammad.ejaz3114@gmail.com 
 
 ---
 
