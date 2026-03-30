@@ -66,9 +66,9 @@ My work focuses on building **high-performance, reliable systems** that combine 
 
 ## 📊 GitHub Stats
 
-![Saud's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+![Saud's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sadiqueejaz316&show_icons=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sadiqueejaz316&layout=compact&theme=radical)
 
 ---
 
