@@ -1,14 +1,22 @@
 # Hi, I'm Mohammad Sadique Ejaz 👋
 
-🎓 Master's Graduate | FPGA / ASIC Design & Verification Engineer | Backend & Embedded Systems Developer  
+### Master's Graduate | Full-Stack Software Engineer | FPGA/ASIC & Embedded Systems | AI & Cloud
+
 📍 Warsaw, Poland  
+🎓 M.Sc. Computer Systems & Networks — Warsaw University of Technology  
+🏅 NAWA Scholarship Recipient
 
 ---
 
 ## 🚀 About Me
 
-I am a Digital Design and Software Engineer with experience in **FPGA/ASIC development, embedded systems, and backend engineering**.  
-My work focuses on building **high-performance, reliable systems** that combine hardware and software — from **RTL design and verification (SystemVerilog/UVM)** to **Python-based backend services and automation**.
+I am a Software and Systems Engineer with experience spanning **full-stack development, backend engineering, FPGA/ASIC design, embedded systems, and AI-driven applications**.
+
+I enjoy working across the stack from designing **REST APIs and distributed backend services** to building responsive web applications, automating deployments, and developing hardware/software systems.
+
+My current focus is on building **scalable full-stack applications and AI-enabled systems** using Python, FastAPI, React, Next.js, TypeScript, PostgreSQL, Docker, and cloud-native technologies.
+
+I also have a strong background in **digital hardware and embedded systems**, including Verilog/SystemVerilog, FPGA development, ARM-based systems, SoC integration, and hardware–software co-design.
 
 🔬 Contributed to **CERN-aligned SINARA instrumentation systems**  
 ⚡ Experienced in **SoC design, hardware-software co-design, and CI/CD automation**  
@@ -18,49 +26,159 @@ My work focuses on building **high-performance, reliable systems** that combine 
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-- Python | C | C++ | Embedded C | Bash | TCL
+### 💻 Full-Stack Development
 
-### ⚙️ Digital Design & FPGA
-- Verilog, SystemVerilog, Migen, LiteX  
-- UVM, RTL Design, CDC Verification  
-- Xilinx Vivado, Vitis, Lattice Diamond, Intel Quartus  
-- Yosys, nextpnr (Open-source FPGA flow)
+- **Backend:** Python, FastAPI, REST APIs, Node.js
+- **Frontend:** React, Next.js, TypeScript
+- **UI:** Tailwind CSS
+- **Databases:** PostgreSQL, SQLite, Redis
+- **Authentication:** JWT, RBAC, OAuth concepts
+- **API Design:** REST, Swagger / OpenAPI
 
-### 🔧 Backend & DevOps
-- REST APIs, HTTP/TCP Servers  
-- Nginx, Redis  
-- Docker, CI/CD, GitHub Actions  
-- Swagger / OpenAPI  
+### ☁️ DevOps & Cloud
 
-### 🧠 Embedded & Systems
-- ARM Cortex (STM32, Zynq SoC)  
-- Embedded Linux, PetaLinux  
-- Firmware Development & BSP  
+- Docker & Kubernetes
+- Jenkins & CI/CD
+- ArgoCD & GitOps
+- Azure, GCP, AWS
+- Terraform
+- HashiCorp Vault
+- SonarQube
+- AppScan
+- Infrastructure automation
+
+### 🤖 AI & GenAI
+
+- LLM APIs
+- AI-assisted applications
+- RAG-based systems
+- AI agents & automation
+- Python AI/ML workflows
+- Vector databases
+- FastAPI-based AI backends
+
+### ⚡ FPGA / ASIC & Digital Design
+
+- Verilog / SystemVerilog
+- UVM
+- Migen / LiteX
+- RTL Design & Verification
+- CDC Verification
+- FPGA SoC Integration
+- SPI, QSPI, I2C, UART
+- AXI, AHB, APB, Wishbone
+
+### 🔧 Embedded Systems
+
+- C / C++ / Embedded C
+- ARM Cortex-A/R/M
+- STM32
+- Xilinx Zynq / Zynq UltraScale+
+- Embedded Linux / PetaLinux
+- Hardware–Software Co-Design
 
 ---
 
-## 🔬 Key Projects
+# 🔨 Featured Projects
 
-### 🔹 FPGA-Based SPI Multiplexer SoC (CERN / SINARA)
-- Designed a **multi-channel SPI system** using **Migen/LiteX**
-- Improved throughput by **30%** vs traditional SPI bridges
-- Integrated with **SoC architecture (Wishbone, UART, GPIO)**
+## 🏗️ Full-Stack Intervention Management Platform
 
-### 🔹 Backend + FPGA Automation Pipeline
-- Built **CI/CD pipelines** for firmware & FPGA builds  
-- Automated workflows using **Python + TCL**  
-- Integrated with **Docker-based environments**
+A full-stack platform designed to manage operational interventions and workflows.
 
-### 🔹 Embedded IoT Platform (ARM-based)
-- Developed firmware using **C/C++ on STM32**
-- Integrated **sensors, communication protocols, and cloud APIs**
-- Enabled real-time monitoring and automation
+**Tech Stack:**
 
-### 🔹 REST API + Scalable Backend System
-- Built **Python-based backend services**
-- Used **Nginx + Redis + Docker**
-- Designed APIs using **Swagger/OpenAPI**
+`FastAPI` `PostgreSQL` `React` `TypeScript` `JWT` `RBAC` `Docker`
+
+### Key Features
+
+- RESTful backend architecture using FastAPI
+- JWT-based authentication and role-based access control
+- Configurable intervention workflows
+- Intelligent worker assignment
+- Notifications and status management
+- Complete audit logging
+- PostgreSQL data persistence
+- React + TypeScript frontend
+
+---
+
+## 🚀 Secure CI/CD & GitOps Platform
+
+Designed an end-to-end CI/CD workflow for automated and secure application delivery.
+
+**Tech Stack:**
+
+`Jenkins` `ArgoCD` `Kubernetes` `AWS` `SonarQube` `AppScan` `HashiCorp Vault` `Docker`
+
+### Key Features
+
+- Automated build and deployment pipelines
+- GitOps-based deployment using ArgoCD
+- Kubernetes-based application orchestration
+- AWS auto-scaling build agents
+- Static code analysis with SonarQube
+- Security scanning with AppScan
+- Secret management using HashiCorp Vault
+- Zero-downtime deployment workflows
+
+---
+
+## 🤖 AI-Assisted Product Analysis System
+
+Developed a full-stack application that uses LLM APIs to assist with product analysis and generate intelligent insights.
+
+**Tech Stack:**
+
+`Python` `Node.js` `REST API` `PostgreSQL` `Docker` `LLM APIs`
+
+### Key Features
+
+- LLM-powered product analysis
+- RESTful backend architecture
+- Containerized deployment
+- PostgreSQL-based persistence
+- Integration with external AI APIs
+- Modular backend architecture
+
+---
+
+## ⚡ FPGA-Based SPI Multiplexer SoC
+
+Digital hardware project developed as part of the **SINARA open-source instrumentation ecosystem**, supporting instrumentation development for **CERN and quantum laboratories**.
+
+**Tech Stack:**
+
+`Verilog` `SystemVerilog` `Migen` `LiteX` `Lattice ECP5` `QuestaSim` `Python`
+
+### Key Features
+
+- FPGA-based SPI multiplexer architecture
+- LiteX-based SoC integration
+- SPI-to-Wishbone communication
+- UART, GPIO and Timer peripherals
+- Clock Domain Crossing (CDC)
+- Simulation-driven verification
+- Hardware/software co-design
+- Performance benchmarking against conventional SPI architectures
+
+---
+
+## 🔌 ARM / STM32 Embedded Systems
+
+Developed embedded applications and firmware for ARM-based microcontrollers.
+
+**Tech Stack:**
+
+`C` `C++` `Embedded C` `STM32` `ARM Cortex-M` `Python`
+
+### Focus Areas
+
+- Firmware development
+- Sensor and actuator integration
+- Real-time data acquisition
+- Communication protocols
+- Hardware debugging
+- IoT and automation applications
 
 ## 🤝 Let's Connect
 
